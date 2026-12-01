@@ -55,7 +55,7 @@
 * 🛠 **Git | Github | Github Desktop | Github Pages**
 * 🏫 **Khan Academy | Harvard CS50 | IBM Skills Build**
 * 👌 **[Kaggle](https://kaggle.com/bornaetminan):**
-  * "Kaggle NoteBook": ```Tear: Expert``` ```Bronz Medals: 33```
+  * "Kaggle NoteBook": ```Tear: Expert``` ```Bronz Medals: 34```
   * "Kaggle Datasets": ```Tear: Expert``` ```Bronz Medals:  4```
 
 
@@ -165,6 +165,12 @@ You can see all my Dataset's on my Kaggle acount and a summary of my Dataset's o
 * [Dataset's documnts on Github repo](https://github.com/Borna-Etminan/Dataset-s)
 
 ---
+## 👨‍💻 Kaggle NoteBook's
+You can see all my Kaggle Codes on my Kaggle acount and a copy of my codes on my Kaggle-Notebook repo:
+* [All copy of Notebooks on Github repo](https://github.com/Borna-Etminan/Kaggle-Notebook)
+* [All of Notebooks on Kaggle](https://kaggle.com/bornaetminan/code)
+
+---
 ## 📜 Guides
 You can see my Guides here, I make guide about things I lean, and then I write them very simple and short:
 * [My Guides repo](https://github.com/Borna-Etminan/Guides)
@@ -175,7 +181,6 @@ You can see my Guides here, I make guide about things I lean, and then I write t
 
 ---
 ## 📫 Contact me
-* 📞 Phone: +989183820252
 * ✉️ Email: borna.etminan34@gmail.com
 * 📱 Telegram: https://t.me/BornaEtminan
 * ✉️ X acount: https://x.com/BornaEtminan
