@@ -187,6 +187,7 @@ You can see my Guides here, I make guide about things I lean, and then I write t
 * 🌊 Olio Profile: https://olio.my/talent/Borna-Etminan
 * ✉️ Kaggle username: https://www.kaggle.com/bornaetminan
 * 📘 Blog on Substack: https://substack.com/@bornaetminan
+* 🤗 Hugging Face Account: https://huggingface.co/Borna-Etminan
 
 
 [![DevDex](https://devdex.tech/badge/Borna-Etminan)](https://devdex.tech/Borna-Etminan/about)
