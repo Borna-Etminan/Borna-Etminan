@@ -147,6 +147,9 @@ I collaborated with CS50X PERSIAN, Harvard University's official team for Persia
 
 ---
 ## 📖 Book
+![Book Cover](https://github.com/Borna-Etminan/Python-Book/blob/main/English/Book-Cover.jpg)
+
+
 I wrote a book about python from start to OOP and I will very happy if you like that
 * [Persian Mode Fidibo link for bying Book](https://fidibo.com/book/195373-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-%D8%AC%D8%A7%D8%AF%D9%88%DB%8C-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%86%D9%88%DB%8C%D8%B3%DB%8C)
 * [English Mode on Fidibo link for bying Book](https://fidibo.com/book/196215-python)
