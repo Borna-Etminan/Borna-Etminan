@@ -55,8 +55,8 @@
 * 🛠 **Git | Github | Github Desktop | Github Pages**
 * 🏫 **Khan Academy | Harvard CS50 | IBM Skills Build**
 * 👌 **[Kaggle](https://kaggle.com/bornaetminan):**
-  * "Kaggle NoteBook": ```Tear: Expert``` ```Bronz Medals: 34```
-  * "Kaggle Datasets": ```Tear: Expert``` ```Bronz Medals:  4```
+  * "Kaggle NoteBook": ```Tier: Expert``` ```Bronz Medals: 34```
+  * "Kaggle Datasets": ```Tier: Expert``` ```Bronz Medals:  4```
 
 
 ### 📊 Special Python Libraries
