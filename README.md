@@ -104,21 +104,23 @@
 * 💪 Growth In Unstable Conditions
 
 ---
-## 📌 Achievements & Certificates
-* 🎓 [IBM Python for Data Science (2025)-Final Score: 96%](https://courses.yl-ptech.skillsnetwork.site/certificates/009cb35d792540259af6b25e960230dd)
-* 🎓 [IBM Data Analysis with Python (2025)-Final Score: 93%](https://courses.yl-ptech.skillsnetwork.site/certificates/0d5f112a5a5b42adab689f53598b55ea)
-* 🎓 [IBM Machine Learning with Python (2025)-Final Score: 100%](https://courses.yl-ptech.skillsnetwork.site/certificates/213541ca87a643408844a9944c7c4c01)
-* 🎓 [IBM Deep Learning with TensorFlow (2026)-Final Score: 95%](https://courses.yl-ptech.skillsnetwork.site/certificates/c0a6fba662be4e45a545ab2b959b1066)
-* 🎓 [IBM Data Visualization with Python (2025)-Final Score: 80%](https://courses.yl-ptech.skillsnetwork.site/certificates/9c4123c94ddb46009a5b30a339fafaa7)
-* 🎓 [Kaggle intro to Deep Learning (2026)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/intro-to-deep-learning)
-* 🎓 [Kaggle Intro to Machine Learning (2025)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/intro-to-machine-learning)
-* 🎓 [Kaggle Intermediate Machine Learning (2025)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/intermediate-machine-learning)
-* 🎓 [Kaggle Machine Learning Explanability (2026)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/machine-learning-explainability)
-* 🎓 [CS50’s Programming with Python – Harvard (2025)-Final Score: 100%](https://cs50.harvard.edu/certificates/2be2f991-3d16-43bb-84ca-8f97a6787d58)
-* 🎓 [CS50's Introduction to CyberSecurity – Harvard (2026)-Final Score: 100%](https://cs50.harvard.edu/certificates/13c7bc50-802a-42d3-860f-7a88ea64da27)
-* 🎓 [CS50’s Introduction to Computer Science – Harvard (2026)-Final Score: 100%](https://cs50.harvard.edu/certificates/69cfa5a2-2e2e-44ca-b45e-cd65aa230e8d)
-* 🎓 [CS50’s Introduction to Databases with SQL – Harvard (2025)-Final Score: 100%](https://cs50.harvard.edu/certificates/45b4b2cc-31f3-4c4c-99ec-2135de608d77)
-
+## 📌 Achievements & Honors
+### 🎓 Certificates
+  * 🎓 [IBM Python for Data Science (2025)-Final Score: 96%](https://courses.yl-ptech.skillsnetwork.site/certificates/009cb35d792540259af6b25e960230dd)
+  * 🎓 [IBM Data Analysis with Python (2025)-Final Score: 93%](https://courses.yl-ptech.skillsnetwork.site/certificates/0d5f112a5a5b42adab689f53598b55ea)
+  * 🎓 [IBM Machine Learning with Python (2025)-Final Score: 100%](https://courses.yl-ptech.skillsnetwork.site/certificates/213541ca87a643408844a9944c7c4c01)
+  * 🎓 [IBM Deep Learning with TensorFlow (2026)-Final Score: 95%](https://courses.yl-ptech.skillsnetwork.site/certificates/c0a6fba662be4e45a545ab2b959b1066)
+  * 🎓 [IBM Data Visualization with Python (2025)-Final Score: 80%](https://courses.yl-ptech.skillsnetwork.site/certificates/9c4123c94ddb46009a5b30a339fafaa7)
+  * 🎓 [Kaggle intro to Deep Learning (2026)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/intro-to-deep-learning)
+  * 🎓 [Kaggle Intro to Machine Learning (2025)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/intro-to-machine-learning)
+  * 🎓 [Kaggle Intermediate Machine Learning (2025)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/intermediate-machine-learning)
+  * 🎓 [Kaggle Machine Learning Explanability (2026)-Final Score: 100%](https://www.kaggle.com/learn/certification/bornaetminan/machine-learning-explainability)
+  * 🎓 [CS50’s Programming with Python – Harvard (2025)-Final Score: 100%](https://cs50.harvard.edu/certificates/2be2f991-3d16-43bb-84ca-8f97a6787d58)
+  * 🎓 [CS50's Introduction to CyberSecurity – Harvard (2026)-Final Score: 100%](https://cs50.harvard.edu/certificates/13c7bc50-802a-42d3-860f-7a88ea64da27)
+  * 🎓 [CS50’s Introduction to Computer Science – Harvard (2026)-Final Score: 100%](https://cs50.harvard.edu/certificates/69cfa5a2-2e2e-44ca-b45e-cd65aa230e8d)
+  * 🎓 [CS50’s Introduction to Databases with SQL – Harvard (2025)-Final Score: 100%](https://cs50.harvard.edu/certificates/45b4b2cc-31f3-4c4c-99ec-2135de608d77)
+### Kaggle Badges
+<img src="https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F1488634%2F163e0f27360ae958da99dde2a68f7e00%2FBadge-46.svg?generation=1727468408101916&alt=media" alt="Badge">
 ---
 # 〽 Github States
 
