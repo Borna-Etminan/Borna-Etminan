@@ -59,7 +59,7 @@
 * 🛠 **Git | Github | Github Desktop | Github Pages**
 * 🏫 **Khan Academy | Harvard CS50 | IBM Skills Build**
 * 👌 **[Kaggle](https://kaggle.com/bornaetminan):**
-  * "Kaggle NoteBook": ```Tier: Expert``` ```Bronz Medals: 34```
+  * "Kaggle NoteBook": ```Tier: Expert``` ```Bronz Medals: 35```
   * "Kaggle Datasets": ```Tier: Expert``` ```Bronz Medals:  4```
 
 
